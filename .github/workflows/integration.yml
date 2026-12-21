@@ -35,7 +35,7 @@ jobs:
           - win16
           - win19
           - win22
-    uses: plus3it/actions-workflows/.github/workflows/test-terrafirm-integration.yml@a6e41877e630b2e3f15b265c2567cfb1076b1346
+    uses: plus3it/actions-workflows/.github/workflows/test-terrafirm-integration.yml@8843b0ea620fa522f6accfdf37bb9dc488a77ed5
     with:
       source-build: ${{ matrix.source-build }}
       watchmaker-git-url: ${{ github.event.inputs.watchmaker-git-url }}
